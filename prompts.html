@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>実務プロンプト集30選｜AI活用スクール公式 特典</title>
+<meta name="description" content="コピーしてそのまま使える、仕事のAIプロンプト30選。AI活用スクール公式LINEの登録特典です。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">AI活用スクール公式 登録特典</span>
+    <h1>実務プロンプト集30選</h1>
+    <p>貼って、【 】を書き換えるだけ。まずは今日5分で試せる3つから。</p>
+    <p class="picks-title">今日5分で試せるおすすめ3選</p>
+    <div id="picks"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>30選すべて</h2>
+    <p class="lead">仕事の場面ごとに選べます。ボタンを押すと、プロンプトがコピーされます。</p>
+    <div class="tabs" id="tabs" role="group" aria-label="カテゴリ"></div>
+    <div id="list"></div>
+    <p class="note">使い方のコツ：【 】の中身を自分の内容に置き換えてから貼り付けます。AIが出した内容は、数字・固有名詞・断定している箇所を、自分の目で確かめてから使ってください。</p>
+  </section>
+
+  <section class="limit" aria-labelledby="limit-h">
+    <h2 id="limit-h">プロンプトを手動でコピペする限界</h2>
+    <p>ここまで試すと、こんなことに気づくはずです。</p>
+    <ul>
+      <li>毎回、探して、コピーして、書き換える手間がかかる</li>
+      <li>うまくいった言い回しが、人にも自分の次回にも残らない</li>
+      <li>AIの出力を確かめる作業が、結局いちばん時間を取る</li>
+    </ul>
+    <div class="six">
+      <b>明日から6日間、LINEで配信します。</b><br>
+      コピペの限界から、仕事の流れに組み込んで自動化するコツまでを、1日1通ずつ解説します。
+    </div>
+    <a class="btn btn-line" data-line href="https://lin.ee/qbprsNL" rel="noopener">LINEに戻って続きを受け取る</a>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>※プロンプトの結果には個人差があり、成果を保証するものではありません。AIの出力は、必ずご自身で確認のうえお使いください。<br>
+  ※本ページの内容の無断転載・再配布はご遠慮ください。</p>
+</footer>
+
+<div class="sticky"><a class="btn btn-line" data-line href="https://lin.ee/qbprsNL" rel="noopener">LINEに戻る</a></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/prompts-data.js"></script>
+<script src="assets/app.js"></script>
+<script>BonusLP.init({ items: window.PROMPTS, picks: ["p01", "p07", "p25"] });</script>
+</body>
+</html>

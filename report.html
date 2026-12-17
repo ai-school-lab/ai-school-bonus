@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>裏側公開レポート｜AI活用スクール公式 特典</title>
+<meta name="description" content="AI社員50名で事業を回している現場の、仕組みと失敗を公開するレポート。AI活用スクール公式LINEの登録特典です。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">AI活用スクール公式 登録特典</span>
+    <h1>裏側公開レポート</h1>
+    <p>AI社員50名で動かしている現場の、仕組みと、うまくいかなかったことまで。そのまま真似できる3つを、先にどうぞ。</p>
+    <p class="picks-title">今日5分で試せるおすすめ3選</p>
+    <div id="picks"></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>1. 全体像：作る役と、確かめる役を分けている</h2>
+    <p class="lead">AIに「作って」と頼むだけでは、公開前に人が全部読み直すことになります。そこで、仕事を次の3段階に分けています。</p>
+    <ol class="steps">
+      <li><b>下書き</b>AI社員が、投稿・記事・応募文などの下書きを作ります。約20分おきの巡回で、順番に処理します。</li>
+      <li><b>検品</b>別の役割が、決めた基準で確かめます。基準に合わなければ差し戻し、自動で作り直させます。</li>
+      <li><b>承認</b>金額・契約・送信など、取り返しがつかないものは、人が承認するまで止まります。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>2. 実例：検品が「公開しない」と止めた日</h2>
+    <p class="lead">ある動画台本の日本語検品で、5か所が差し戻されました。</p>
+    <div class="fail"><b>指摘の例</b><br>「95なら」という例が唐突で、「95℃で洗うのか」と誤解されやすい。直し案も、検品側が一緒に出しました。</div>
+    <div class="fail"><b>結果</b><br>作り直しの回数の上限を超えたため、公開せず、人の確認待ちに回りました。誤った情報が出る前に止まった例です。</div>
+    <p class="note">ポイントは、「基準を言葉にしておく」ことです。基準があるから、AIが作ったものを、別のAIが同じ物差しで確かめられます。</p>
+  </section>
+
+  <section>
+    <h2>3. 実例：応募しない、を先に決める</h2>
+    <p class="lead">仕事の依頼には、条件が合わないものも混ざります。そこで、次のような「足切り」を先に決めています。</p>
+    <ol class="steps">
+      <li><b>発注者の条件を満たさない</b>本人確認がない、評価や実績が少ない場合は、応募しない側に倒します。</li>
+      <li><b>単価が基準を下回る</b>安売りをしないため、基準未満は自動で閉じます。</li>
+      <li><b>事実の記入が必要な項目が残っている</b>事実を創作して送らないため、空欄があれば止めます。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>4. 失敗も公開：同じ失敗が繰り返された話</h2>
+    <p class="lead">うまくいった話だけでは、仕組みの価値は分かりません。実際に起きた失敗です。</p>
+    <div class="fail"><b>何が起きたか</b><br>動画の説明文にあった「【出典】」という見出しを、チェック機能が「未記入の穴埋め（【 】）」と誤判定。同じ投稿が、何度も失敗を繰り返しました。</div>
+    <div class="fail"><b>どう直したか</b><br>チェックの基準は緩めず、出力する表記だけを変えて解決しました。失敗の記録があったので、原因をすぐ特定できました。</div>
+    <p class="note">学び：基準を緩めて通すのではなく、原因を見つけて直す。失敗の記録を残しておく仕組みが、改善の速さを決めます。</p>
+  </section>
+
+  <section>
+    <h2>5. 安全装置：ミスが起きても被害が出ない設計</h2>
+    <ol class="steps">
+      <li><b>有料記事の誤公開を防ぐ</b>公開の前に、条件が満たされているか確かめます。</li>
+      <li><b>秘密情報の保護</b>外へ出す文章に、秘密情報が混ざっていないか走査します。</li>
+      <li><b>公開後の確認</b>投稿したら終わりにせず、ログインなしで見られる状態かまで確かめます。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>6. 自分の仕事で試す</h2>
+    <p class="lead">レポートの考え方を、そのまま自分の仕事に当てはめるためのプロンプトです。</p>
+    <div class="tabs" id="tabs" role="group" aria-label="カテゴリ"></div>
+    <div id="list"></div>
+  </section>
+
+  <section class="limit" aria-labelledby="limit-h">
+    <h2 id="limit-h">プロンプトを手動でコピペする限界</h2>
+    <p>3段階に分けても、コピーして貼る作業を毎回人がしていたら、次のような壁にあたります。</p>
+    <ul>
+      <li>下書き・検品・承認を、毎回手でつなぐのは続かない</li>
+      <li>基準を決めても、運用が人の記憶頼みになる</li>
+      <li>失敗の記録が残らず、同じ失敗を繰り返す</li>
+    </ul>
+    <div class="six">
+      <b>明日から6日間、LINEで配信します。</b><br>
+      手動の限界から、業務の流れに組み込んで自動化するコツまでを、1日1通ずつ解説します。
+    </div>
+    <a class="btn btn-line" data-line href="https://lin.ee/qbprsNL" rel="noopener">LINEに戻って続きを受け取る</a>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>※本レポートは運用の実例であり、同じ成果を保証するものではありません。事例は個別の依頼者・案件が特定されない形に整えています。<br>
+  ※本ページの内容の無断転載・再配布はご遠慮ください。</p>
+</footer>
+
+<div class="sticky"><a class="btn btn-line" data-line href="https://lin.ee/qbprsNL" rel="noopener">LINEに戻る</a></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/report-data.js"></script>
+<script src="assets/app.js"></script>
+<script>BonusLP.init({ items: window.PROMPTS, picks: ["r01", "r02", "r03"] });</script>
+</body>
+</html>
